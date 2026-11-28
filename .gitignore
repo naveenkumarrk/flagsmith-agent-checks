@@ -25,3 +25,7 @@ src/CI_COMMIT_SHA
 *.iml
 
 AGENTS.local.md
+
+# Local release-check playground credentials and SDK environment
+.local/
+release-checks/flagsmith.env
